@@ -1,0 +1,32 @@
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+<IfModule mod_mime.c>
+  AddType application/xml .xml
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Keep every indexable URL on the same HTTPS, non-www origin.
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP_HOST} ^(www\.)?higgsrad\.ir$ [NC]
+  RewriteRule ^ https://higgsrad.ir%{REQUEST_URI} [R=301,L]
+  RewriteCond %{HTTP_HOST} ^www\.higgsrad\.ir$ [NC]
+  RewriteRule ^ https://higgsrad.ir%{REQUEST_URI} [R=301,L]
+  # Products created after upload use the universal runtime product page.
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^products/([a-z0-9-]+)/?$ /product/?id=$1 [R=302,L,NE]
+  # Legacy panel links continue to work with the static query-based shell.
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^adminpanel/(.+?)/?$ /adminpanel/?view=$1 [R=302,L,NE,QSA]
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(?:html|txt)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.(?:js|css|woff|woff2|webp|png|jpg|jpeg|svg|mp4)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+</IfModule>

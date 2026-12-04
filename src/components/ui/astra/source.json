@@ -1,0 +1,107 @@
+{
+  "repository": "https://github.com/uiastra/astraicons",
+  "commit": "9a71f9279b98860e8dca554c2d3a30ab9c4f121f",
+  "style": "linear",
+  "files": [
+    {
+      "file": "arrow-down.svg",
+      "sha256": "d63285184688202fc1a3a061f1eb5a647a511e55daa69289858c1685beccaa39"
+    },
+    {
+      "file": "arrow-left.svg",
+      "sha256": "46fa5cd1b7ab76a2fd3ffe2b8261fbabce69e50b6af7f5de05dd45782e7119c7"
+    },
+    {
+      "file": "check-circle.svg",
+      "sha256": "de19ef5af01876c666d352538c860dd919374d9fc3f01912323dfebb45defd81"
+    },
+    {
+      "file": "check.svg",
+      "sha256": "35cccdae235c152069eafe508a48e761bf5a6ea3ec9747fdead70187b63aa1fa"
+    },
+    {
+      "file": "eye.svg",
+      "sha256": "d115ecf069b1bdcce7e14cf411c9767b31903bd240f0bd20e1032db9ff570a76"
+    },
+    {
+      "file": "eye-slash.svg",
+      "sha256": "34e858f00f98f706978b51da872ee885d9b86db00329cbdd2e154ee3cfb54c1f"
+    },
+    {
+      "file": "headset.svg",
+      "sha256": "92adf064ec34376074af0692bbf9296f36474fe876de9f7c357df41ab4b78f1d"
+    },
+    {
+      "file": "lock.svg",
+      "sha256": "a42196a174173ed84d23a6b4a4865e42bab83c1d29eb8822ad8a1205b3e27176"
+    },
+    {
+      "file": "location.svg",
+      "sha256": "f4fa157e4f1fe632df239c86cad6dcfb5b219df98a564967cf4211b86023b5ce"
+    },
+    {
+      "file": "menu.svg",
+      "sha256": "7beb2829d4a885b75b34a380387274831f52a482371851b3479f84eab25399f3"
+    },
+    {
+      "file": "minus.svg",
+      "sha256": "c728bb4bc0441f399595678a175a1e85dfa472e7e02c134bd52638b419773f17"
+    },
+    {
+      "file": "plus.svg",
+      "sha256": "b4d5ffb1af84a7a006dba7364f12e90072873010ddaaa7de39b77d8796685353"
+    },
+    {
+      "file": "refresh-ccw.svg",
+      "sha256": "f7854217b439b32f93aed1320334ce03bcf8740266b51b2d9c2cd4f44bd149fa"
+    },
+    {
+      "file": "search.svg",
+      "sha256": "3b54031356f88534b1af9b8e9362b0dd2280f02000628fcee97170530b9218c9"
+    },
+    {
+      "file": "settings-2.svg",
+      "sha256": "de8ba88fb98ebf3d10777c0a9cc9f3c4d41ffb228a0713b9d1c3e6526049afdc"
+    },
+    {
+      "file": "shield-1.svg",
+      "sha256": "2217cb62b125fced128e3d104f75358d78f682a2e4a6127223eb79972ba8cd19"
+    },
+    {
+      "file": "bag.svg",
+      "sha256": "db9f693001903e1f918aae9f346fc4aa8795615a7582581573395dad09179876"
+    },
+    {
+      "file": "filter-2.svg",
+      "sha256": "02febd74627ff6f057a3c97e85731168238a9c61fc7ba18fde6b3a1aa3c22b6c"
+    },
+    {
+      "file": "trash.svg",
+      "sha256": "63f8783436112969af9cbf1522af5280afe7220ba1da0669886100d860b13faa"
+    },
+    {
+      "file": "truck.svg",
+      "sha256": "88903a7d814801435fab435ba1f5bc38e5bcaf34a682c2d82eed00cf46b76c52"
+    },
+    {
+      "file": "profile-1.svg",
+      "sha256": "53a6977c2cfa09ec823f0ff5325f503271fee108e0ab8c1f13b686923bb6f4f8"
+    },
+    {
+      "file": "wallet.svg",
+      "sha256": "c1796bdaa10d094ef0afd86118869757fbb7215a4343d210c25959505b39eb14"
+    },
+    {
+      "file": "close.svg",
+      "sha256": "e72387f49d3d09811b0d16d6572711f0e7116886527d7c4014875135dc297384"
+    },
+    {
+      "file": "share-2.svg",
+      "sha256": "6b3ff566b999f12634578a397900fd24ee16cce34f034c7f981b86bc4617ebcd"
+    },
+    {
+      "file": "copy.svg",
+      "sha256": "56e2adb099979dded11758fdbbd897707d063e30b88f989b999f529850f81c84"
+    }
+  ]
+}

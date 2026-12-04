@@ -1,0 +1,1 @@
+import { Suspense } from "react";import { AdminRoute } from "@/components/admin/route";export const dynamicParams=false;export function generateStaticParams(){return [{path:[]}];}export default function Page(){return <Suspense fallback={<p>در حال دریافت پنل…</p>}><AdminRoute/></Suspense>;}

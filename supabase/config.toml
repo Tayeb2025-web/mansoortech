@@ -1,0 +1,10 @@
+project_id = "mansoortech"
+[functions.mansoortech-api]
+# Public catalogue and guest checkout are intentional; protected operations
+# validate JWT via Auth.getUser and a non-user-editable staff profile.
+verify_jwt = false
+
+[functions.sms-auth]
+# Supabase Auth calls this server-to-server using Standard Webhooks signatures.
+# The handler verifies the signature and timestamp before contacting SMS.ir.
+verify_jwt = false

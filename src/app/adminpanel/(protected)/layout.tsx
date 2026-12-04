@@ -1,0 +1,1 @@
+import { Suspense } from "react";import { AdminGate } from "@/components/admin/gate";export default function ProtectedLayout({children}:{children:React.ReactNode}){return <Suspense fallback={<p>در حال بررسی حساب…</p>}><AdminGate>{children}</AdminGate></Suspense>;}
